@@ -1,0 +1,45 @@
+{
+    "hero": {
+        "title1": "Enter The",
+        "title2": "Void",
+        "subtitle": "Where the night comes alive.",
+        "cta": "Get Tickets"
+    },
+    "navbar": {
+        "home": "Home",
+        "events": "Events",
+        "about": "About",
+        "tickets": "Get Tickets"
+    },
+    "events": {
+        "title": "Upcoming",
+        "titleHighlight": "Events",
+        "subtitle": "Swipe to explore the madness",
+        "tickets": "Get Tickets",
+        "ended": "Event Ended"
+    },
+    "about": {
+        "title": "Beyond",
+        "titleHighlight": "Reality",
+        "description": "Corazon isn't just a party. It's a movement. A sanctuary for the night owls, the dreamers, and the rebels. We curate experiences that blur the line between performance and rave.",
+        "stat1": "Events",
+        "stat2": "Attendees",
+        "stat3": "Artists"
+    },
+    "newsletter": {
+        "title": "Join The",
+        "titleHighlight": "Inner Circle",
+        "description": "Be the first to know about secret locations, early bird tickets, and exclusive guest lists.",
+        "name": "Full Name",
+        "email": "Email Address",
+        "phone": "Phone Number",
+        "birthday": "Birthday (DD/MM)",
+        "address": "City / Address",
+        "submit": "Subscribe Now",
+        "processing": "Processing...",
+        "success": "You are on the list! Get ready."
+    },
+    "footer": {
+        "rights": "All Rights Reserved"
+    }
+}

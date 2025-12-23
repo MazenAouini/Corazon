@@ -1,0 +1,45 @@
+{
+    "hero": {
+        "title1": "Entrez Dans",
+        "title2": "Le Vide",
+        "subtitle": "Là où la nuit prend vie.",
+        "cta": "Billetterie"
+    },
+    "navbar": {
+        "home": "Accueil",
+        "events": "Événements",
+        "about": "À Propos",
+        "tickets": "Billetterie"
+    },
+    "events": {
+        "title": "Événements",
+        "titleHighlight": "À Venir",
+        "subtitle": "Glissez pour explorer la folie",
+        "tickets": "Acheter",
+        "ended": "Terminé"
+    },
+    "about": {
+        "title": "Au-delà de",
+        "titleHighlight": "La Réalité",
+        "description": "Corazon n'est pas juste une fête. C'est un mouvement. Un sanctuaire pour les noctambules, les rêveurs et les rebelles. Nous créons des expériences qui brouillent la frontière entre performance et rave.",
+        "stat1": "Événements",
+        "stat2": "Participants",
+        "stat3": "Artistes"
+    },
+    "newsletter": {
+        "title": "Rejoignez",
+        "titleHighlight": "Le Cercle",
+        "description": "Soyez le premier informé des lieux secrets, des billets prévente et des listes d'invités exclusives.",
+        "name": "Nom Complet",
+        "email": "Adresse Email",
+        "phone": "Numéro de Téléphone",
+        "birthday": "Anniversaire (JJ/MM)",
+        "address": "Ville / Adresse",
+        "submit": "S'inscrire",
+        "processing": "Traitement...",
+        "success": "Vous êtes sur la liste ! Préparez-vous."
+    },
+    "footer": {
+        "rights": "Tous Droits Réservés"
+    }
+}

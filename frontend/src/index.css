@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  /* Kinetic Editorial Palette */
+  --color-primary: #ff2e2e;
+  /* Electric Red */
+  --color-secondary: #0a0a0a;
+  /* Rich Black */
+  --color-surface: #111111;
+  --color-text: #ededed;
+  --color-text-dim: #888888;
+  --color-neon-red: #ff2e2e;
+  --color-neon-orange: #ff9900;
+  --color-crimson: #DC143C;
+
+  /* Fonts */
+  --font-display: "Syne", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Custom Easings */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body {
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Defaults */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+h1 {
+  @apply text-6xl md:text-8xl lg:text-9xl;
+}
+
+h2 {
+  @apply text-5xl md:text-7xl lg:text-8xl;
+}
+
+h3 {
+  @apply text-4xl md:text-6xl;
+}
+
+/* Utility Classes */
+.blend-difference {
+  mix-blend-mode: difference;
+}
+
+.clip-text-image {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Phone Input Overrides */
+.PhoneInputInput {
+  background: transparent !important;
+  color: white !important;
+  border-bottom: 1px solid #333 !important;
+  border-radius: 0 !important;
+  font-family: var(--font-body);
+  padding-left: 0 !important;
+}
+
+.PhoneInputCountrySelect {
+  background: var(--color-surface);
+  color: white;
+  border: none;
+}
